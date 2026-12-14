@@ -79,10 +79,10 @@ $$('.js-ics').forEach(btn => btn.addEventListener('click', e => {
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Benedetta e Giuseppe//Matrimonio//IT', 'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT', 'UID:matrimonio-benedetta-giuseppe-20270424@sito',
     'DTSTAMP:20261210T000000Z',
-    'DTSTART;TZID=Europe/Rome:20270424T113000',
+    'DTSTART;TZID=Europe/Rome:20270424T110000',
     'SUMMARY:Matrimonio di Benedetta e Giuseppe',
     'LOCATION:Cattedrale di San Lorenzo Maiorano\\, Piazza Giovanni XXIII\\, 71043 Manfredonia (FG)',
-    'DESCRIPTION:Cerimonia alle 11:30. A seguire ricevimento a La Locanda del Carrubo\\, SP53 Km 4\\, Localit\u00e0 Montelci\\, 71030 Mattinata (FG).',
+    'DESCRIPTION:Accoglienza degli invitati alle 11:00\\, inizio della celebrazione alle 11:30. A seguire ricevimento a La Locanda del Carrubo\\, SP53 Km 4\\, Localit\u00e0 Montelci\\, 71030 Mattinata (FG).',
     'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
   const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
   const a = document.createElement('a'); a.href = url; a.download = 'matrimonio-benedetta-giuseppe.ics';
